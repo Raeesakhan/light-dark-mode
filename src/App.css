@@ -1,0 +1,30 @@
+#root {
+  margin: 0 ;
+  padding: 0;
+  text-align: center;
+
+}
+.container {
+  width: 100%;
+  min-height: 100vh;
+}
+.container,button{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.light {
+  background-color: pink;
+  color: #000000;
+}
+
+/* Dark mode */
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.light-mode {
+  border: 1 solid gray;
+}
